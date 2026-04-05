@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>لوفينغ هومز - الحزم والأسعار</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <div class="logo">
+    <a href="index.html"><img src="images/logo.jpg" alt="لوفينغ هومز"></a>
+  </div>
+  <nav>
+    <ul>
+      <li><a href="index.html">الرئيسية</a></li>
+      <li><a href="rooms.html">الغرف والمرافق</a></li>
+      <li><a href="spa.html">المنتجع</a></li>
+      <li><a href="medical.html">الخدمات البيطرية</a></li>
+      <li><a href="activities.html">الأنشطة الخارجية</a></li>
+      <li><a href="packages.html">الحزم</a></li>
+      <li><a href="custom.html">احجز الان</a></li>
+      <li><a href="contact.html">اتصل بنا</a></li>
+    </ul>
+  </nav>
+</header>
+
+<div class="controls">
+  <button onclick="changeTextSize(2)" class="btn-green">تكبير النص +</button>
+  <button onclick="changeTextSize(-2)" class="btn-green">تصغير النص -</button>
+</div>
+
+<h1>حزم الإقامة والخدمات 💎</h1>
+
+<div class="cards-container">
+
+  <!-- الحزمة المميزة -->
+  <div class="card">
+    <h3>الحزمة المميزة</h3>
+    <img src="images/tttttt.jpg" alt="الحزمة المميزة">
+    <div>
+      <div class="price">350 SAR</div>
+      <ul class="features" id="text1">
+        <li>4 جولات مشي يومية</li>
+        <li>مساحة عشب خاصة</li>
+        <li>تحديثات صور يومية</li>
+        <li>حفرة رمل للعب</li>
+      </ul>
+      <button onclick="readText('text1')" class="btn-green">🔊 قراءة المميزات</button>
+      <button onclick="choose('Premium')" class="btn-blue">احجز الآن</button>
+    </div>
+  </div>
+
+  <!-- الحزمة الكلاسيكية -->
+  <div class="card">
+    <h3>الحزمة الكلاسيكية</h3>
+    <img src="images/T.jpg" alt="الحزمة الكلاسيكية">
+    <div>
+      <div class="price">250 SAR</div>
+      <ul class="features" id="text2">
+        <li>3 جولات مشي</li>
+        <li>لعب جماعي</li>
+        <li>تنظيف وحلاقة</li>
+        <li>حفرة رمل</li>
+      </ul>
+      <button onclick="readText('text2')" class="btn-green">🔊 قراءة المميزات</button>
+      <button onclick="choose('Classic')" class="btn-blue">احجز الآن</button>
+    </div>
+  </div>
+
+  <!-- حزمة اليوم -->
+  <div class="card">
+    <h3>حزمة اليوم</h3>
+    <img src="images/www.webp" alt="حزمة اليوم">
+    <div>
+      <div class="price">150 SAR</div>
+      <ul class="features" id="text3">
+        <li>جولتان مشي</li>
+        <li>مسار رشاقة</li>
+        <li>وجبة صحية</li>
+        <li>اللعب في الرمل</li>
+      </ul>
+      <button onclick="readText('text3')" class="btn-green">🔊 قراءة المميزات</button>
+      <button onclick="choose('DayCare')" class="btn-blue">احجز الآن</button>
+    </div>
+  </div>
+<div class="card">
+    <h3>الحزم المخصصة</h3>
+    <img src="images/EEEEEEEEEEEEEEEEEEEE.avif" alt="الحزم المخصصة">
+    <div>
+      <div class="price">حسب الطلب</div>
+      <ul class="features" id="text4">
+        <li>اختيار عدد الجولات</li>
+        <li>خدمات إضافية حسب رغبتك</li>
+        <li>تخصيص كامل للبرنامج</li>
+      </ul>
+      
+      <button onclick="readText('text4')" class="btn-green">🔊 قراءة المميزات</button>
+      <a href="contact.html" class="btn-booking" style="display: block; text-align: center; padding: 10px; background-color: #007bff; color: white; text-decoration: none; border-radius: 5px; margin-top: 15px;">
+        اتصل بنا
+      </a>
+    </div>
+  </div>
+    </div>
+  </div>
+
+</div>
+
+<footer>
+  <p>تابعونا على منصاتنا:</p>
+  <div class="social">
+    <a href="https://www.facebook.com">فيسبوك</a>
+    <a href="https://www.instagram.com">إنستغرام</a>
+    <a href="https://wa.me/962000000000">واتساب</a>
+  </div>
+  <p>© 2026 لوفينغ هومز</p>
+</footer>
+
+<script>
+let size = 16;
+function changeTextSize(delta){ size+=delta; document.body.style.fontSize=size+"px"; }
+function readText(id){ 
+  let text=document.getElementById(id).innerText; 
+  let speech=new SpeechSynthesisUtterance(text); 
+  speech.lang="ar"; 
+  speechSynthesis.speak(speech); 
+}
+function choose(name){ 
+  document.getElementById("package").value=name; 
+  document.getElementById("form").scrollIntoView({behavior:"smooth"}); 
+}
+</script>
+
+</body>
+</html>

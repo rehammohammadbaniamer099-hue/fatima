@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>لوفينغ هومز - نموذج الحجز</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <div class="logo">
+    <a href="index.html">
+      <img src="images/logo.jpg" alt="لوفينغ هومز">
+    </a>
+  </div>
+  <nav>
+    <ul>
+      <li><a href="index.html">الرئيسية</a></li>
+      <li><a href="rooms.html">الغرف والمرافق</a></li>
+      <li><a href="spa.html">المنتجع</a></li>
+      <li><a href="medical.html">الخدمات البيطرية</a></li>
+      <li><a href="activities.html">الأنشطة الخارجية</a></li>
+      <li><a href="packages.html">الحزم</a></li>
+      <li><a href="custom.html">احجز الان</a></li>
+      <li><a href="contact.html">اتصل بنا</a></li>
+    </ul>
+  </nav>
+</header>
+
+<div class="controls">
+  <button onclick="increaseText()">تكبير النص +</button>
+  <button onclick="decreaseText()">تصغير النص -</button>
+</div>
+
+<div class="form-container">
+  <h1>نموذج الحجز 🐾</h1>
+  <form id="bookingForm">
+    <input type="text" placeholder="الاسم الكامل" required>
+    <input type="tel" placeholder="رقم الهاتف" required>
+    <select required>
+      <option value="">اختر نوع الغرفة</option>
+      <option>غرفة خاصة</option>
+      <option>غرفة مزدوجة</option>
+      <option>VIP</option>
+    </select>
+    <select>
+      <option value="">الخدمات البيطرية</option>
+      <option>فحص</option>
+      <option>تطعيم</option>
+      <option>عناية</option>
+    </select>
+    <select>
+      <option value="">الأنشطة الخارجية</option>
+      <option>تمشية في الغابات</option>
+      <option>مسار الرشاقة</option>
+      <option>مساحة العشب</option>
+    </select>
+    <textarea placeholder="ملاحظات إضافية"></textarea>
+    <button type="submit" class="btn-green">تأكيد الحجز ✅</button>
+  </form>
+</div>
+
+<footer>
+  <p>تابعونا على منصاتنا:</p>
+  <div class="social">
+    <a href="https://www.facebook.com" target="_blank">فيسبوك</a>
+    <a href="https://www.instagram.com" target="_blank">إنستغرام</a>
+    <a href="https://wa.me/962000000000" target="_blank">واتساب</a>
+  </div>
+  <p>© 2026 لوفينغ هومز</p>
+</footer>
+
+<script>
+let size = 16;
+
+function increaseText(){
+  size += 2;
+  document.body.style.fontSize = size + "px";
+}
+
+function decreaseText(){
+  size -= 2;
+  document.body.style.fontSize = size + "px";
+}
+
+document.getElementById("bookingForm").addEventListener("submit", function(e){
+  e.preventDefault();
+  alert("✅ شكراً! تم استلام طلب الحجز بنجاح.");
+});
+</script>
+
+</body>
+</html>

@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>لوفينغ هومز - المراعي والأنشطة الخارجية</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="شعار">
+    <!-- تصغير الشعار -->
+    <a href="index.html"><img src="images/logo.jpg" alt="Logo" style="width:80px;"></a>
+  </div>
+  <nav>
+    <ul>
+      <li><a href="index.html">الرئيسية</a></li>
+      <li><a href="rooms.html">الغرف والمرافق</a></li>
+      <li><a href="spa.html">المنتجع</a></li>
+      <li><a href="medical.html">الخدمات البيطرية</a></li>
+      <li><a href="activities.html">الأنشطة الخارجية</a></li>
+      <li><a href="packages.html">الحزم</a></li>
+      <li><a href="custom.html">احجز الان</a></li>
+      <li><a href="contact.html">اتصل بنا</a></li>
+    </ul>
+  </nav>
+</header>
+
+<div class="controls">
+  <button onclick="تكبيرالنص()" class="btn-green">تكبير النص +</button>
+  <button onclick="تصغيرالنص()" class="btn-green">تصغير النص -</button>
+</div>
+
+<h1>المراعي والأنشطة الخارجية</h1>
+
+<div class="cards-container">
+
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?q=80&w=1000">
+    <div>
+      <h3>التمشية في الغابات</h3>
+      <p id="نص1">نوفر جولات مشي يومية في المسارات الطبيعية ليستمتع الكلب بالطبيعة والهواء النقي.</p>
+
+      <button onclick="قراءةالنص('نص1')" class="btn-green">🔊 قراءة النص</button>
+      <button onclick="window.location.href='custom.html'" class="btn-green">احجز الآن</button>
+      <button onclick="إقرارالنص(this)" class="btn-blue">✅ أوافق على النص</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1535930891776-0c2dfb7fda1a?q=80&w=1000">
+    <div>
+      <h3>مسار الرشاقة</h3>
+      <p id="نص2">مسار تدريب يساعد الكلاب على تحسين اللياقة.</p>
+
+      <button onclick="قراءةالنص('نص2')" class="btn-green">🔊 قراءة النص</button>
+      <button onclick="window.location.href='custom.html'" class="btn-green">احجز الآن</button>
+      <button onclick="إقرارالنص(this)" class="btn-blue">✅ أوافق على النص</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1503256207526-0d5d80fa2f47?q=80&w=1000">
+    <div>
+      <h3>مساحة العشب</h3>
+      <p id="نص3">منطقة عشبية واسعة للعب بحرية.</p>
+
+      <button onclick="قراءةالنص('نص3')" class="btn-green">🔊 قراءة النص</button>
+      <button onclick="window.location.href='custom.html'" class="btn-green">احجز الآن</button>
+      <button onclick="إقرارالنص(this)" class="btn-blue">✅ أوافق على النص</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="images/SU.jpg">
+    <div>
+      <h3>المراعي الآمنة</h3>
+      <p id="نص4">مراعي محاطة بسياج آمن للكلاب.</p>
+
+      <button onclick="قراءةالنص('نص4')" class="btn-green">🔊 قراءة النص</button>
+      <button onclick="window.location.href='custom.html'" class="btn-green">احجز الآن</button>
+      <button onclick="إقرارالنص(this)" class="btn-blue">✅ أوافق على النص</button>
+    </div>
+  </div>
+
+</div>
+
+<footer>
+  <p>تابعونا عبر المنصات الرسمية:</p>
+  <div class="social">
+    <a href="https://www.facebook.com" target="_blank">Facebook</a>
+    <a href="https://www.instagram.com" target="_blank">Instagram</a>
+    <a href="https://wa.me/962000000000" target="_blank">WhatsApp</a>
+  </div>
+  <p>© 2026 لوفينغ هومز</p>
+</footer>
+
+<script>
+let حجم=16;
+function تكبيرالنص(){حجم+=2;document.body.style.fontSize=حجم+"px";}
+function تصغيرالنص(){حجم-=2;document.body.style.fontSize=حجم+"px";}
+function قراءةالنص(id){
+  let نص=document.getElementById(id).innerText;
+  let كلام=new SpeechSynthesisUtterance(نص);
+  كلام.lang="ar-SA";
+  window.speechSynthesis.speak(كلام);
+}
+function إقرارالنص(زر){
+  زر.innerText="✅ تم الإقرار";
+  زر.disabled=true;
+  زر.style.background="#95a5a6";
+}
+</script>
+
+</body>
+</html>

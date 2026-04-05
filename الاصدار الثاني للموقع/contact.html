@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>لوفينغ هومز - اتصل بنا</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* 🔥 الهيدر */
+.header {
+  background: #2c3e50;
+  text-align: center;
+  padding: 15px;
+}
+
+/* الشعار فوق */
+.logo-section img {
+  width: 70px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+/* شريط التنقل بالنص */
+.nav {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 8px 12px;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+.nav a:hover {
+  background: #27ae60;
+}
+
+/* الأزرار */
+.controls {
+  text-align: center;
+  margin: 20px;
+}
+
+.controls button {
+  padding: 10px;
+  margin: 5px;
+  background: #27ae60;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* المحتوى */
+.container {
+  max-width: 600px;
+  margin: 20px auto;
+  padding: 20px;
+}
+
+.container h1 {
+  text-align: center;
+  color: #2c3e50;
+}
+
+.info-box, .form-box {
+  margin-bottom: 15px;
+  padding: 15px;
+  background: #f9f9f9;
+  border-radius: 8px;
+}
+
+/* الفورم */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+input, textarea {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+button[type="submit"] {
+  background: #27ae60;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* الفوتر */
+.footer {
+  background: #2c3e50;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+}
+
+.footer a {
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+}
+</style>
+
+</head>
+
+<body>
+
+<header class="header">
+
+  <!-- الشعار -->
+  <div class="logo-section">
+    <a href="index.html">
+      <img src="images/logo.jpg" alt="لوفينغ هومز">
+    </a>
+  </div>
+
+  <!-- شريط التنقل -->
+  <nav class="nav">
+    <a href="index.html">الرئيسية</a>
+    <a href="rooms.html">الغرف والمرافق</a>
+    <a href="spa.html">المنتجع</a>
+    <a href="medical.html">الخدمات البيطرية</a>
+    <a href="activities.html">الأنشطة الخارجية</a>
+    <a href="packages.html">الحزم</a>
+    <a href="custom.html">احجز الان</a>
+    <a href="contact.html">اتصل بنا</a>
+  </nav>
+
+</header>
+
+<div class="controls">
+  <button onclick="increaseText()">تكبير النص +</button>
+  <button onclick="decreaseText()">تصغير النص -</button>
+</div>
+
+<div class="container">
+  <h1>اتصل بنا 📞</h1>
+
+  <div class="info-box">
+    <h3>تواصل مع فريق الخبراء</h3>
+    <p>
+      سواء كان لديك استفسار أو ترغب في حجز إقامة خاصة،
+      املأ النموذج أدناه وسنقوم بالرد عليك في أقرب وقت.
+    </p>
+  </div>
+
+  <div class="form-box">
+    <form id="contactForm">
+      <input type="text" placeholder="الاسم الكامل" required>
+      <input type="email" placeholder="البريد الإلكتروني" required>
+      <textarea rows="5" placeholder="اكتب رسالتك هنا..." required></textarea>
+
+      <button type="submit">إرسال الرسالة الآن ✉️</button>
+    </form>
+  </div>
+</div>
+
+<footer class="footer">
+  <p>تواصل معنا عبر منصاتنا الرسمية:</p>
+  <div>
+    <a href="#">فيسبوك</a>
+    <a href="#">إنستغرام</a>
+    <a href="#">واتساب</a>
+  </div>
+  <p>© 2026 لوفينغ هومز</p>
+</footer>
+
+<script>
+let size=16;
+
+function increaseText(){
+  size+=2;
+  document.body.style.fontSize=size+"px";
+}
+
+function decreaseText(){
+  size-=2;
+  document.body.style.fontSize=size+"px";
+}
+
+document.getElementById("contactForm").addEventListener("submit", function(e){
+  e.preventDefault();
+
+  let inputs = document.querySelectorAll("#contactForm input, #contactForm textarea");
+  let valid = true;
+
+  inputs.forEach(input => {
+    if(input.value.trim() === ""){
+      valid = false;
+    }
+  });
+
+  if(valid){
+    alert("✅ شكراً، تم إكمال العملية بنجاح");
+  }else{
+    alert("❌ يرجى تعبئة جميع الحقول");
+  }
+});
+</script>
+
+</body>
+</html>

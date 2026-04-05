@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>لوفينغ هومز - الرئيسية</title>
+<link rel="stylesheet" href="style.css">
+
+<style>
+.شعار img {
+  width: 80px;
+}
+
+.cards-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  margin: 20px;
+}
+
+.card {
+  flex: 1 1 30%;
+  max-width: 300px;
+  text-align: center;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  overflow: hidden;
+  background: #fff;
+}
+
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.card div {
+  padding: 10px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="شعار">
+    <a href="index.html">
+      <img src="images/logo.jpg" alt="Logo">
+    </a>
+  </div>
+  <nav>
+    <ul>
+      <li><a href="index.html">الرئيسية</a></li>
+      <li><a href="rooms.html">الغرف والمرافق</a></li>
+      <li><a href="spa.html">المنتجع</a></li>
+      <li><a href="medical.html">الخدمات البيطرية</a></li>
+      <li><a href="activities.html">الأنشطة الخارجية</a></li>
+      <li><a href="packages.html">الحزم</a></li>
+      <li><a href="contact.html">احجز الان</a></li>
+      <li><a href="contact.html">اتصل بنا</a></li>
+    </ul>
+  </nav>
+</header>
+
+<div class="cards-container">
+
+  <!-- الكروت القديمة -->
+  <div class="card">
+    <img src="images/ffffffff444.jpg">
+    <div>
+      <h3>❄️ غرفة خاصة</h3>
+      <p id="text1">كل غرفة مزودة بنظام تبريد وتدفئة حديث.</p>
+      <button onclick="readText('text1')">🔊 قراءة النص</button>
+      <button onclick="window.location.href='contact.html'">احجز الآن</button>
+      <button onclick="agreeText(this)">✅ أوافق</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="images/AF.jpg">
+    <div>
+      <h3>📺 غرفة مزدوجة</h3>
+      <p id="text2">غرفة تحتوي شاشة لراحة الكلاب.</p>
+      <button onclick="readText('text2')">🔊 قراءة النص</button>
+      <button onclick="window.location.href='contact.html'">احجز الآن</button>
+      <button onclick="agreeText(this)">✅ أوافق</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="images/imag.jpg">
+    <div>
+      <h3>🎾 جناح VIP</h3>
+      <p id="text3">مساحات لعب واسعة وآمنة.</p>
+      <button onclick="readText('text3')">🔊 قراءة النص</button>
+      <button onclick="window.location.href='contact.html'">احجز الآن</button>
+      <button onclick="agreeText(this)">✅ أوافق</button>
+    </div>
+  </div>
+
+  <!-- 🔥 الكرت الجديد (خدمة التوصيل) -->
+  <div class="card">
+    <img src="images/iiiiiiiiiii.jpg">
+    <div>
+      <h3>🚗 خدمة التوصيل</h3>
+      <p id="text4">
+        نوفر خدمة توصيل آمنة ومريحة لنقل الكلاب من وإلى الموقع باستخدام سيارات مجهزة لضمان راحتهم وسلامتهم.
+      </p>
+
+      <button onclick="readText('text4')">🔊 قراءة النص</button>
+
+      <button onclick="ايقاف()">⏹️ إيقاف النص</button>
+
+      <button onclick="window.location.href='contact.html'">اتصل بنا</button>
+    </div>
+  </div>
+
+</div>
+
+<script>
+let حجم = 16, خطاب;
+
+function readText(id){
+  let text = document.getElementById(id).innerText;
+  خطاب = new SpeechSynthesisUtterance(text);
+  خطاب.lang="ar";
+  window.speechSynthesis.speak(خطاب);
+}
+
+function ايقاف(){
+  window.speechSynthesis.cancel();
+}
+
+function agreeText(button){
+  button.innerText="تم الإقرار";
+  button.disabled=true;
+}
+</script>
+
+<footer>
+  <p>© 2026 لوفينغ هومز</p>
+  <p>تواصلوا معنا عبر منصاتنا الرسمية:</p>
+  <div class="social">
+    <a href="https://www.facebook.com" target="_blank">فيسبوك</a>
+    <a href="https://www.instagram.com" target="_blank">انستقرام</a>
+    <a href="https://wa.me/962000000000" target="_blank">واتساب</a>
+  </div>
+</footer>
+
+</body>
+</html>

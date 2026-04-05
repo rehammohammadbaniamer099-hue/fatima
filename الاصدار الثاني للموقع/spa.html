@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>لوفينغ هومز - صالة الحلاقة والمنتجع</title>
+<link rel="stylesheet" href="style.css">
+
+<style>
+  /* ضبط حجم الشعار وتوسيط الهيدر */
+  .شعار img {
+    width: 80px; /* حجم الشعار الصغير */
+    height: auto;
+  }
+
+  /* تنسيق الأزرار العامة */
+  .btn-green { margin: 5px; padding: 8px 15px; background: #27ae60; color: white; border: none; border-radius: 6px; cursor: pointer; }
+  .btn-blue { margin: 5px; padding: 8px 15px; background: #3498db; color: white; border: none; border-radius: 6px; cursor: pointer; }
+  .btn-orange { margin: 5px; padding: 8px 15px; background: #e67e22; color: white; border: none; border-radius: 6px; cursor: pointer; text-decoration: none; display: inline-block; }
+
+  /* تنسيق الحاويات */
+  .intro { text-align: center; margin: 20px; }
+  h1 { text-align: center; color: #2c3e50; }
+
+  .cards-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    margin: 20px;
+  }
+
+  .card {
+    flex: 1 1 250px;
+    max-width: 300px;
+    text-align: center;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    overflow: hidden;
+    background: #fff;
+    padding-bottom: 15px;
+  }
+
+  .card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+  }
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="شعار">
+    <a href="index.html">
+      <img src="images/logo.jpg" alt="Logo">
+    </a>
+  </div>
+  <nav>
+    <ul>
+      <li><a href="index.html">الرئيسية</a></li>
+      <li><a href="rooms.html">الغرف والمرافق</a></li>
+      <li><a href="spa.html">المنتجع</a></li>
+      <li><a href="medical.html">الخدمات البيطرية</a></li>
+      <li><a href="activities.html">الأنشطة الخارجية</a></li>
+      <li><a href="packages.html">الحزم</a></li>
+      <li><a href="contact.html">احجز الان</a></li>
+      <li><a href="contact.html">اتصل بنا</a></li>
+    </ul>
+  </nav>
+</header>
+
+<h1>صالة الحلاقة والمنتجع الصحي</h1>
+
+<div class="intro">
+  <p id="نص1">يقدم المنتجع خدمات كاملة للعناية بالكلاب مع الحلاقة والتنظيف ومنطقة الاسترخاء</p>
+  <button onclick="قراءةالنص('نص1')" class="btn-green">🔊 قراءة النص</button>
+  <button onclick="إقرارالنص(this)" class="btn-blue">✅ أوافق على النص</button>
+</div>
+
+<div class="cards-container">
+  <div class="card">
+    <img src="images/f.jpg" alt="صالة الحلاقة">
+    <div>
+      <h3>صالة الحلاقة</h3>
+      <p id="نص2">قص وتصفيف احترافي</p>
+      <button onclick="قراءةالنص('نص2')" class="btn-green">🔊 قراءة</button>
+      <button onclick="window.location.href='contact.html'" class="btn-orange">احجز الآن</button>
+      <button onclick="إقرارالنص(this)" class="btn-blue">✅ أوافق</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="images/R.jpg" alt="جلسات تنظيف">
+    <div>
+      <h3>جلسات تنظيف</h3>
+      <p id="نص3">تنظيف كامل للكلاب</p>
+      <button onclick="قراءةالنص('نص3')" class="btn-green">🔊 قراءة</button>
+      <button onclick="window.location.href='contact.html'" class="btn-orange">احجز الآن</button>
+      <button onclick="إقرارالنص(this)" class="btn-blue">✅ أوافق</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="images/ss.jpg" alt="منطقة الاسترخاء">
+    <div>
+      <h3>منطقة الاسترخاء</h3>
+      <p id="نص4">مكان هادئ ومريح</p>
+      <button onclick="قراءةالنص('نص4')" class="btn-green">🔊 قراءة</button>
+      <button onclick="window.location.href='contact.html'" class="btn-orange">احجز الآن</button>
+      <button onclick="إقرارالنص(this)" class="btn-blue">✅ أوافق</button>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <p>© 2026 لوفينغ هومز</p>
+  <p>تواصلوا معنا عبر منصاتنا الرسمية:</p>
+  <div class="social">
+    <a href="https://www.facebook.com" target="_blank">فيسبوك</a>
+    <a href="https://www.instagram.com" target="_blank">انستقرام</a>
+    <a href="https://wa.me/962000000000" target="_blank">واتساب</a>
+  </div>
+</footer>
+
+<script>
+let حجم=16;
+function قراءةالنص(id){
+  window.speechSynthesis.cancel();
+  let نص=document.getElementById(id).innerText;
+  let كلام=new SpeechSynthesisUtterance(نص);
+  كلام.lang="ar";
+  window.speechSynthesis.speak(كلام);
+}
+function إقرارالنص(زر){
+  زر.innerText="✅ تم الإقرار";
+  زر.disabled=true;
+}
+</script>
+
+</body>
+</html>

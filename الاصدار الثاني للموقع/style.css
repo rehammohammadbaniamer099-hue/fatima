@@ -1,0 +1,115 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+header {
+  background: #2c3e50;
+  text-align: center;
+  padding: 15px;
+  color: white;
+}
+header .logo img {
+  width: 120px;
+  border-radius: 10px;
+}
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  padding: 0;
+  flex-wrap: wrap;
+}
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 8px 12px;
+}
+/* أزرار التحكم */
+.controls {
+  text-align: center;
+  margin: 20px;
+}
+h1 {
+  text-align: center;
+  color: #2c3e50;
+  margin: 20px 0;
+}
+.cards-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 20px;
+}
+.card {
+  flex: 1 1 30%;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  overflow: hidden;
+  text-align: center;
+  background: #fff;
+  transition: transform 0.3s;
+}
+.card img {
+  width: 200px;
+  height: 150px;
+  object-fit: cover;
+  cursor: pointer;
+  transition: transform 0.3s;
+}
+.card img:hover {
+  transform: scale(1.2);
+}
+.card div {
+  padding: 15px;
+}
+.price {
+  font-size: 18px;
+  font-weight: bold;
+  margin: 10px 0;
+}
+.features {
+  text-align: right;
+  padding-left: 20px;
+}
+button {
+  margin: 5px;
+  padding: 8px 15px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.btn-green {
+  background: #27ae60;
+  color: white;
+}
+.btn-blue {
+  background: #3498db;
+  color: white;
+}
+.form-container {
+  padding: 20px;
+  max-width: 600px;
+  margin: auto;
+}
+.form-container input,
+.form-container select,
+.form-container textarea {
+  width: 100%;
+  padding: 8px;
+  margin: 5px 0;
+}
+footer {
+  background: #2c3e50;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+}
+footer .social a {
+  color: white;
+  text-decoration: none;
+  margin: 0 10px;
+}

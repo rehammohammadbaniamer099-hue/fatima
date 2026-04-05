@@ -1,0 +1,160 @@
+:root {
+  --رئيسي: #2c3e50;
+  --ثانوي: #e67e22;
+  --أخضر: #27ae60;
+  --خلفية: #f4f7f6;
+}
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: var(--خلفية);
+  color: #333;
+  direction: rtl;
+}
+header {
+  background: var(--رئيسي);
+  text-align: center;
+  padding: 15px;
+}
+header img {
+  width: 120px;
+  border-radius: 10px;
+}
+nav ul {
+  list-style: none;
+  margin: 10px 0 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 8px 12px;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+nav ul li a:hover {
+  background: var(--ثانوي);
+}
+.تحكم {
+  text-align: center;
+  margin: 20px;
+}
+
+.تحكم button {
+  padding: 10px 15px;
+  margin: 5px;
+  border: none;
+  background: var(--أخضر);
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.تحكم button:hover {
+  background: #1e8449;
+}
+
+h1 {
+  text-align: center;
+  color: var(--رئيسي);
+  margin: 30px 0;
+}
+
+.بطاقات {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  padding: 20px;
+}
+
+.بطاقة {
+  background: white;
+  width: 300px;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+  text-align: center;
+  transition: 0.3s;
+}
+
+.بطاقة:hover {
+  transform: translateY(-5px);
+}
+
+.بطاقة img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  transition: 0.4s;
+}
+
+.بطاقة img:hover {
+  transform: scale(1.1);
+}
+
+.بطاقة .محتوى {
+  padding: 15px;
+  text-align: right;
+}
+
+.زر {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 8px 15px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  color: white;
+}
+
+.زر-أزرق {
+  background: #3498db;
+}
+
+.زر-أخضر {
+  background: var(--أخضر);
+}
+
+.زر:hover {
+  opacity: 0.8;
+}
+
+form {
+  max-width: 800px;
+  margin: 30px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+input, textarea, select {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+footer {
+  background: var(--رئيسي);
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+}
+footer a {
+  color: var(--ثانوي);
+  text-decoration: none;
+  margin: 0 10px;
+}
+@media (max-width: 600px) {
+  nav ul {
+    flex-direction: column;
+  }
+  .بطاقة {
+    width: 90%;
+  }
+}

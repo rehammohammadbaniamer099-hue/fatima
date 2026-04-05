@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>لوفينغ هومز - الخدمات البيطرية</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="شعار">
+    <!-- تم تصغير الشعار هنا -->
+    <a href="index.html">
+      <img src="images/logo.jpg" alt="Logo" style="width:80px;">
+    </a>
+  </div>
+  <nav>
+    <ul>
+      <li><a href="index.html">الرئيسية</a></li>
+      <li><a href="rooms.html">الغرف والمرافق</a></li>
+      <li><a href="spa.html">المنتجع</a></li>
+      <li><a href="medical.html">الخدمات البيطرية</a></li>
+      <li><a href="activities.html">الأنشطة الخارجية</a></li>
+      <li><a href="packages.html">الحزم</a></li>
+      <li><a href="custom.html">احجز الان</a></li>
+      <li><a href="contact.html">اتصل بنا</a></li>
+    </ul>
+  </nav>
+</header>
+
+<div class="controls">
+  <button onclick="تكبيرالنص()" class="btn-green">تكبير النص +</button>
+  <button onclick="تصغيرالنص()" class="btn-green">تصغير النص -</button>
+</div>
+
+<h1>الخدمات البيطرية المتوفرة</h1>
+
+<div class="cards-container">
+  <div class="card">
+    <h3>التطعيمات الوقائية</h3>
+    <p id="نص1">نقدم جميع التطعيمات الأساسية والمتقدمة للكلاب لضمان صحتهم وحمايتهم من الأمراض المعدية.</p>
+    <button onclick="قراءةالنص('نص1')" class="btn-green">🔊 قراءة النص</button>
+    <button onclick="إقرارالنص(this)" class="btn-blue">✅ أوافق على النص</button>
+  </div>
+
+  <div class="card">
+    <h3>الفحوصات الدورية</h3>
+    <p id="نص2">فحوصات شاملة للكشف المبكر عن أي مشكلات صحية.</p>
+    <button onclick="قراءةالنص('نص2')" class="btn-green">🔊 قراءة النص</button>
+    <button onclick="إقرارالنص(this)" class="btn-blue">✅ أوافق على النص</button>
+  </div>
+
+  <div class="card">
+    <h3>الولادة والإشراف عليها</h3>
+    <p id="نص3">توفير بيئة آمنة للكلاب الحوامل مع مراقبة كاملة أثناء الولادة.</p>
+    <button onclick="قراءةالنص('نص3')" class="btn-green">🔊 قراءة النص</button>
+    <button onclick="إقرارالنص(this)" class="btn-blue">✅ أوافق على النص</button>
+  </div>
+
+  <div class="card">
+    <h3>العمليات الجراحية</h3>
+    <p id="نص4">نجري العمليات الجراحية باستخدام أحدث الأجهزة الطبية.</p>
+    <button onclick="قراءةالنص('نص4')" class="btn-green">🔊 قراءة النص</button>
+    <button onclick="إقرارالنص(this)" class="btn-blue">✅ أوافق على النص</button>
+  </div>
+
+  <div class="card">
+    <h3>الاستشارات الطبية</h3>
+    <p id="نص5">تقديم استشارات طبية متخصصة لصحة كلبك.</p>
+    <button onclick="قراءةالنص('نص5')" class="btn-green">🔊 قراءة النص</button>
+    <button onclick="إقرارالنص(this)" class="btn-blue">✅ أوافق على النص</button>
+  </div>
+</div>
+
+<footer>
+  <p>تواصلوا معنا عبر منصاتنا الرسمية:</p>
+  <div class="social">
+    <a href="https://www.facebook.com" target="_blank">Facebook</a>
+    <a href="https://www.instagram.com" target="_blank">Instagram</a>
+    <a href="https://wa.me/962000000000" target="_blank">WhatsApp</a>
+  </div>
+  <p>© 2026 لوفينغ هومز</p>
+</footer>
+
+<script>
+let حجم=16;
+function تكبيرالنص(){حجم+=2;document.body.style.fontSize=حجم+"px";}
+function تصغيرالنص(){حجم-=2;document.body.style.fontSize=حجم+"px";}
+function قراءةالنص(id){
+  let نص=document.getElementById(id).innerText;
+  let كلام=new SpeechSynthesisUtterance(نص);
+  كلام.lang="ar-SA";
+  window.speechSynthesis.speak(كلام);
+}
+function إقرارالنص(زر){
+  زر.innerText="✅ تم الإقرار";
+  زر.disabled=true;
+  زر.style.background="#95a5a6";
+}
+</script>
+
+</body>
+</html>
